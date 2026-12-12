@@ -15,10 +15,11 @@ with SHA-256 verification. For SwiftPM:
 .product(name: "RanaMapsSDK", package: "RanaMapsSDK")
 ```
 
-For CocoaPods, add this to your app target in the Podfile and run `pod install`:
+For CocoaPods, add this to your app target in the Podfile and run `pod install`. The SDK comes from Rana's own
+server because CocoaPods no longer accepts new releases:
 
 ```ruby
-pod "RanaMapsSDK", "0.5.0"
+pod 'RanaMapsSDK', :podspec => 'https://assets.ranamaps.com/sdk/ios/0.5.0/RanaMapsSDK.podspec'
 ```
 
 Use one dependency manager only. Import `RanaMapsSDK`. Use a public Rana key restricted to your bundle identifier;
